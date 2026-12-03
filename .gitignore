@@ -1,0 +1,12 @@
+# arduino-cli build output
+build/
+*.elf
+*.map
+*.merged.bin
+
+# python
+__pycache__/
+*.pyc
+
+# intermediate analysis data
+*.npy
